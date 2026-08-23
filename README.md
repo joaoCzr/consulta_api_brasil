@@ -6,6 +6,14 @@ Este projeto nasceu com a ideia de consolidar os estudos de **consumo de API por
 
 A API escolhida foi a [**BrasilAPI**](https://brasilapi.com.br/), que tem como principal finalidade ser **gratuita** e disponibilizar de maneira aberta diversos dados públicos brasileiros (CNPJ, CEP, bancos, feriados, entre outros). Neste projeto, o endpoint utilizado é o de **consulta de CNPJ**.
 
+## 📸 Demonstração
+
+### Menu principal
+<img width="700" alt="Interface do CONSULTERMINAL" src="https://github.com/user-attachments/assets/9fbbe178-06fb-4ee0-81bf-4bbbe09b7df1" />
+
+### Resultado da consulta
+<img width="700" alt="Resultado de uma consulta de CNPJ" src="https://github.com/user-attachments/assets/d29a1a4e-8479-440b-bb87-5a8d15bc909d" />
+
 ## Versões
 
 O estudo foi dividido em duas versões, para explorar o mesmo consumo de API em contextos diferentes:
